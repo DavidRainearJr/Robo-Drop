@@ -4,7 +4,7 @@ Robo Drop is a set of drag-and-drop Windows batch utilities for copying, moving,
 
 ## Scripts
 
-- `00 - Transfer Here.bat` asks once whether all dropped items should be copied, moved, or mirrored.
+- `00 - Robo Drop - Choose Mode.bat` prompts once for Copy, Move, or Mirror and applies that choice to every dropped item.
 - `00 - Copy Here.bat` immediately copies all dropped items.
 - `00 - Move Here.bat` immediately moves all dropped items.
 - `00 - Mirror Here.bat` immediately mirrors dropped folders. Individual files are synchronized without deleting other destination files.
